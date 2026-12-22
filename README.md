@@ -16,6 +16,7 @@ This repository hosts Xila's public organization profile, default issue and pull
 - [README starting point](templates/README.md) and [adaptation guide](templates/README-guide.md): a common presentation frame with optional body sections for different repository roles.
 - [Issue templates](.github/ISSUE_TEMPLATE/): bug reports, feature requests and engineering tasks.
 - [Pull request template](.github/pull_request_template.md).
+- [Security policy](SECURITY.md): the private channel for vulnerability reports and the supported versions.
 
 ## Organization profile
 
