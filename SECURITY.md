@@ -4,9 +4,10 @@ This policy applies to each `xila-project` repository that has no security polic
 
 ## Report a vulnerability
 
-Send an email to [contact@xila.dev](mailto:contact@xila.dev). This address is the private channel for security reports.
+Report a vulnerability through a private channel. Do not report it in a public issue, a pull request, a discussion or the Matrix room.
 
-Do not report a vulnerability in a public issue, a pull request, a discussion or the Matrix room.
+1. **GitHub private vulnerability reporting.** Open the **Security** tab of the affected repository and select **Report a vulnerability**.
+2. **Email.** Send the report to [contact@xila.dev](mailto:contact@xila.dev).
 
 ## What to include
 
@@ -25,7 +26,7 @@ Xila is before version 1.0. It has no stable release.
 
 | Version                                                                                           | Security fixes |
 | ------------------------------------------------------------------------------------------------- | -------------- |
-| The `main` branch of each repository                                                              | Yes            |
+| The `main` branch of each repository that is not archived                                         | Yes            |
 | The [newest development release](https://github.com/xila-project/platforms/releases) of Platforms | Yes            |
 | Older development releases                                                                        | No             |
 
