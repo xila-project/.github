@@ -20,6 +20,15 @@ Report a vulnerability through a private channel. Do not report it in a public i
 
 Remove passwords, private keys, network names and personal data from logs before you send them.
 
+## Response times
+
+- We confirm each report within 7 days.
+- We tell you within 14 days if we can reproduce the problem and how serious it is.
+- We fix serious problems first, but we do not promise a date for a fix.
+- We agree the date of publication with you, at the latest 90 days after your report.
+
+These times are targets, not a contract.
+
 ## Supported versions
 
 Xila is before version 1.0. It has no stable release.
